@@ -1,5 +1,3 @@
-# Overview of the YAML configuration file
-
 The key idea of this file is provide a simple, well structured, easily human-readable configuration of the model.
 By model, we mean the ODE system model as well as the fitting model.
 
